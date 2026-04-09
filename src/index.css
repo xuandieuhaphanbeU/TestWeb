@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 35 30% 96%;
+    --foreground: 25 40% 12%;
+
+    --card: 35 25% 93%;
+    --card-foreground: 25 40% 12%;
+
+    --popover: 35 30% 96%;
+    --popover-foreground: 25 40% 12%;
+
+    --primary: 30 65% 38%;
+    --primary-foreground: 40 50% 96%;
+
+    --secondary: 140 25% 35%;
+    --secondary-foreground: 140 10% 96%;
+
+    --muted: 35 20% 88%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 45 80% 55%;
+    --accent-foreground: 25 40% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 20% 82%;
+    --input: 30 20% 82%;
+    --ring: 30 65% 38%;
+
+    --radius: 0.5rem;
+
+    --river: 195 55% 42%;
+    --river-foreground: 195 20% 96%;
+    --earth: 25 55% 28%;
+    --earth-foreground: 35 30% 96%;
+    --rice: 45 80% 55%;
+    --rice-foreground: 25 40% 12%;
+    --flood: 160 40% 35%;
+    --flood-foreground: 160 15% 96%;
+    --dry: 35 60% 50%;
+    --dry-foreground: 35 30% 96%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-shadow-hero {
+    text-shadow: 0 2px 20px rgba(0,0,0,0.5);
+  }
+}
